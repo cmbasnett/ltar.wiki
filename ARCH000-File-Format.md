@@ -1,4 +1,4 @@
-This page describes the format for game archive files (`*.ARCH000`) files found in F.E.A.R. and other games running on the Lithtech Jupiter Engine.
+This page describes the format for game archive files (`*.ARCH000`) files found in F.E.A.R. and other games running on the [Lithtech Jupiter Engine](https://en.wikipedia.org/wiki/LithTech#LithTech_Jupiter).
 
 All binary numeric values are in big-endian bye-order.
 
