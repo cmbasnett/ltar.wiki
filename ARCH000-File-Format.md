@@ -23,7 +23,7 @@ All binary numeric values are in big-endian bye-order.
 | CompressedSize[†]() | `uint64` | Compressed file size in bytes.
 | Flags | `uint32` | Always `0`.
 
-† This is speculative, as other archive files are known to store a file-size and a "size-on-disk" (compressed size). However, it seems as though this is perhaps a vestige of an unused feature of the archive system, as the `Size` and `CompressedSize` are always identical.
+† This is speculative, as other archive files are known to store a file size and a "size-on-disk" (compressed size). However, it seems as though this is perhaps a vestige of an unused feature of the archive system, as the `Size` and `CompressedSize` are always identical.
 
 # Directory
 | Name | Type | Notes |
